@@ -1,3 +1,25 @@
+1. Qué es el Diseño Responsivo
+
+Es una técnica de diseño web que adapta automáticamente la estructura y los elementos de una página al tamaño de la pantalla del dispositivo.
+👉 Su objetivo es que el usuario tenga una buena experiencia visual y de navegación sin importar si entra desde un celular, una tablet o una PC.
+
+🧩 2. Principios del Diseño Responsivo
+
+El diseño responsivo se basa en tres pilares principales:
+
+Diseño fluido (%):
+En lugar de usar tamaños fijos en píxeles, se usan porcentajes o unidades relativas para que los elementos se ajusten al ancho de la pantalla.
+
+Imágenes flexibles:
+Las imágenes cambian de tamaño sin distorsionarse gracias a reglas como max-width: 100%; y height: auto;.
+
+Media Queries:
+Son reglas en CSS que permiten aplicar estilos diferentes según el ancho del dispositivo, por ejemplo:
+
+@media (max-width: 600px) {
+  /* estilos para celulares */
+}
+
 Diseño fluido (%):
 En lugar de usar tamaños fijos en píxeles, se usan porcentajes o unidades relativas para que los elementos se ajusten al ancho de la pantalla.
 
